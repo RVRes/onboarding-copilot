@@ -1,0 +1,13 @@
+[project]
+name = "onboarding-copilot"
+version = "0.1.0"
+description = "Persistent onboarding + skill-growth companion agent, built on Google ADK and MCP."
+requires-python = ">=3.11"
+dependencies = [
+    # "google-adk",
+    # "mcp",
+    # "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,13 @@
+# Internal planning notes — never committed, never shared externally.
+.claude/
+.plan/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
